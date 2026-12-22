@@ -1,4 +1,4 @@
-/* Copyright (C) 2024-2026 Stefan-Mihai MOGA
+/* Copyright (C) 2024-2027 Stefan-Mihai MOGA
 This file is part of IntelliEdit application developed by Stefan-Mihai MOGA.
 IntelliEdit is an alternative Windows version to the famous Microsoft Notepad!
 
@@ -60,6 +60,6 @@ IntelliEdit. If not, see <http://www.opensource.org/licenses/gpl-3.0.html>*/
 
 #define INSTALLER_URL _T("https://www.moga.doctor/freeware/IntelliEditSetup.msi")
 #define APPLICATION_URL _T("https://www.moga.doctor/freeware/IntelliEdit.xml")
-#define USER_MANUAL_URL _T("https://www.moga.doctor/intelliedit/")
+#define USER_MANUAL_URL _T("https://www.moga.doctor/freeware/IntelliEdit.html")
 
 #endif //PCH_H
